@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Émissions de la semaine</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #E0DDE5;
+            padding: 40px 20px;
+        }
+
+        .header {
+            background: #152B6E;
+            color: #FFFFFF;
+            padding: 30px;
+            text-align: center;
+            border-radius: 15px;
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            max-width: 200px;
+            height: auto;
+            margin-bottom: 20px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .header h1 {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 24px;
+            opacity: 0.9;
+        }
+
+        .semaine {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .jour {
+            background: #FFFFFF;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(21, 43, 110, 0.1);
+        }
+
+        .jour-titre {
+            background: #FFD604;
+            color: #152B6E;
+            padding: 15px 25px;
+            border-radius: 10px;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .emissions {
+            display: grid;
+            gap: 15px;
+        }
+
+        .emission {
+            background: #152B6E;
+            color: #FFFFFF;
+            padding: 25px;
+            border-radius: 12px;
+            display: grid;
+            grid-template-columns: 120px 1fr;
+            gap: 20px;
+            align-items: center;
+            transition: transform 0.2s;
+        }
+
+        .emission:hover {
+            transform: translateX(5px);
+        }
+
+        .emission-heure {
+            background: #FFD604;
+            color: #152B6E;
+            font-size: 28px;
+            font-weight: bold;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .emission-info {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .emission-nom {
+            font-size: 26px;
+            font-weight: bold;
+            color: #FFD604;
+        }
+
+        .emission-invite {
+            font-size: 20px;
+            opacity: 0.95;
+        }
+
+        .invite-label {
+            color: #FFD604;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .logo {
+                max-width: 150px;
+            }
+
+            .header h1 {
+                font-size: 36px;
+            }
+            
+            .jour-titre {
+                font-size: 28px;
+            }
+
+            .emission {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .emission-heure {
+                font-size: 24px;
+            }
+
+            .emission-nom {
+                font-size: 22px;
+            }
+
+            .emission-invite {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img src="logo.png" alt="Logo Radio Bouton" class="logo">
+        <p>Planning des émissions de la semaine</p>
+    </div>
+
+    <div class="semaine">
+        <!-- LUNDI -->
+        <div class="jour">
+            <div class="jour-titre">LUNDI</div>
+            <div class="emissions">
+                <div class="emission">
+                    <div class="emission-heure">8h - 10h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">LA MATINALE</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> Fabien</div>
+                    </div>
+                </div>
+                <div class="emission">
+                    <div class="emission-heure">13h - 14h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">PARLONS-EN</div>
+                        <div class="emission-invite"><span class="invite-label">Animatrice :</span> Mireille et ses invités XXXX</div>
+                    </div>
+                </div>
+                <div class="emission">
+                    <div class="emission-heure">18h - 19h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">ARDEN'&SPORT</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> Jean-Pierre et Rémi avec leurs invités XXXX</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MARDI -->
+        <div class="jour">
+            <div class="jour-titre">MARDI</div>
+            <div class="emissions">
+                <div class="emission">
+                    <div class="emission-heure">8h - 10h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">LA MATINALE</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> Fabien</div>
+                    </div>
+                </div>
+                <div class="emission">
+                    <div class="emission-heure">19h - 20h30</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">STUDIO COUNTRY</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> Patrick</div>
+                    </div>
+                </div>
+                <div class="emission">
+                    <div class="emission-heure">21h - 22h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">L'HEURE DU FRISSON</div>
+                        <div class="emission-invite"><span class="invite-label">Animatrice :</span> Carmen</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MERCREDI -->
+        <div class="jour">
+            <div class="jour-titre">MERCREDI</div>
+            <div class="emissions">
+                <div class="emission">
+                    <div class="emission-heure">8h - 10h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">LA MATINALE</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> Fabien</div>
+                    </div>
+                </div>
+                <div class="emission">
+                    <div class="emission-heure">17h - 18h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">ROUTE 66</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> Thierry</div>
+                    </div>
+                </div>
+                <div class="emission">
+                    <div class="emission-heure">17h - 18h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">LOCOMOTIVO</div>
+                        <div class="emission-invite"><span class="invite-label">Animateurs :</span> Nicolas / Leïla</div>
+                    </div>
+                </div>
+                <div class="emission">
+                    <div class="emission-heure">19h - 20h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">TRAVELING SOUND</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> Luaka</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- JEUDI -->
+        <div class="jour">
+            <div class="jour-titre">JEUDI</div>
+            <div class="emissions">
+                <div class="emission">
+                    <div class="emission-heure">8h - 10h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">LA MATINALE</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> Fabien</div>
+                    </div>
+                </div>
+                <div class="emission">
+                    <div class="emission-heure">18h - 19h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">PARLONS-EN (Rediff)</div>
+                        <div class="emission-invite"><span class="invite-label">Animatrice :</span> Mireille et ses invités XXXX</div>
+                    </div>
+                </div>
+                <div class="emission">
+                    <div class="emission-heure">19h - 20h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">MUSIKULTURE</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> Chris</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- VENDREDI -->
+        <div class="jour">
+            <div class="jour-titre">VENDREDI</div>
+            <div class="emissions">
+                <div class="emission">
+                    <div class="emission-heure">8h - 10h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">LA MATINALE</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> Fabien</div>
+                    </div>
+                </div>
+                <div class="emission">
+                    <div class="emission-heure">14h - 16h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">PARLONS-EN LE DOCS</div>
+                        <div class="emission-invite"><span class="invite-label">Animatrice :</span> Mireille et ses invités XXXX</div>
+                    </div>
+                </div>
+                <div class="emission">
+                    <div class="emission-heure">18h - 19h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">BOUTON DE CULTURE</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> Jojo et ses invités XXXX</div>
+                    </div>
+                </div>
+                <div class="emission">
+                    <div class="emission-heure">19h - 20h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">DISTORSION</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> John</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SAMEDI -->
+        <div class="jour">
+            <div class="jour-titre">SAMEDI</div>
+            <div class="emissions">
+                <div class="emission">
+                    <div class="emission-heure">9h - 10h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">ON NE SAIT PAS QUOI FAIRE</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> Hugo</div>
+                    </div>
+                </div>
+                <div class="emission">
+                    <div class="emission-heure">10h - 12h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">Y'A DE LA VOIX</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> Jojo</div>
+                    </div>
+                </div>
+                <div class="emission">
+                    <div class="emission-heure">19h - 20h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">GROOVE ET SENTIMENT</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> Antoine</div>
+                    </div>
+                </div>
+                <div class="emission">
+                    <div class="emission-heure">20h - 2h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">ARDEN'MIX</div>
+                        <div class="emission-invite"><span class="invite-label">Animateurs :</span> Freddy, Hugo, Flavien, Droszah, Mickaël</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DIMANCHE -->
+        <div class="jour">
+            <div class="jour-titre">DIMANCHE</div>
+            <div class="emissions">
+                <div class="emission">
+                    <div class="emission-heure">10h - 12h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">LE BRUNCH ARDENNAIS</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> Bryan et ses invités XXXX</div>
+                    </div>
+                </div>
+                <div class="emission">
+                    <div class="emission-heure">14h - 17h</div>
+                    <div class="emission-info">
+                        <div class="emission-nom">FRÉQUENCE TROPICALE</div>
+                        <div class="emission-invite"><span class="invite-label">Animateur :</span> Max</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
